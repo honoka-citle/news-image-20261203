@@ -6,20 +6,18 @@
 
 An entry for the make.fun bounty [Sum up 3 December's world news in one image](https://make.fun/bounty/news-image-20261203): one picture that tells the whole day at a glance.
 
-## What is on the front page
+## What is on the front page (final version)
 
-The paper is drawn as a single 1024×1024 front page, with the date in a red band across the top and an AI'S TAKE strip underneath it:
+A dense, newspaper-style front page: **44 stories** in regional sections, every item carrying a source and a status, a UTC timeline of the day, a dotted world map in the masthead, and an explicit date check ("2026-12-03 = THURSDAY, VERIFIED"). The AI'S TAKE is kept to one line: *"A day of wars, votes and water — Ukraine bleeds, India redraws its parliament, California drowns."*
 
-- **Lead — Ukraine.** Russian missiles and drones kill at least 17 people across Ukraine — eight in Kyiv, six at a Kharkiv bus station — and damage the German Embassy. Zelenskyy appeals for air defences, with 60 Patriot interceptors still awaiting US approval, as Poland urges NATO to down Russian missiles.
-- **India votes.** The Rajya Sabha votes today on bills reserving 33% of seats for women and expanding parliament by 50%. The Lok Sabha passed them 363–166, and Prime Minister Modi urges a unanimous vote.
-- **California storm.** An El Niño storm dumps more than 10 inches of rain on Ventura County; a 72-year-old man is presumed dead after a debris flow, and Governor Newsom declares an emergency in Los Angeles and Ventura counties.
-- **China–North Korea.** On Kim Jong Un's first state visit to China, Xi Jinping pledges steadfast support and the two leaders agree to deepen cooperation.
-- **Israel.** Gadi Eisenkot's path to power narrows after Naftali Bennett rules out a minority government backed by the Joint List; Eisenkot still vows to form a government.
-- **Epstein files.** The US Senate unanimously passes the Epstein Files Transparency Act II, letting victims and states sue over withheld records; the bill goes to President Trump.
-- **Also today.** Trump authorizes US military aid to Syria; the UAE quits the US-led Sudan peace group; the Pentagon says China tested a space weapon; Haiti opens a new public hospital in a win over gangs.
-- **Sport.** Cricket: Mitchell Marsh hits 105 as Australia beat England by 33 runs in the final T20; England take the series 3–2.
-
-The AI'S TAKE on the day: *"Ukraine bleeds, India redraws its parliament, California floods."*
+- **Europe — war & politics (9).** Russia kills 17 across Ukraine; German Embassy damaged in Kyiv; Zelenskyy appeals for air defences; Poland urges NATO missile action; Rubio warns the war could spread; Putin signs a record defence budget; Ukraine hits two S-400 systems; the EU boards a 'shadow fleet' tanker; a Swiss court convicts a former Belarus officer.
+- **Asia-Pacific (8).** Xi and Kim deepen cooperation; India votes on the women's quota; India's fourth big reactor goes critical; South Korea's record budget; Vietnam commutes death sentences; Pacific drought deepens; China tested a space weapon, the Pentagon says; Chinese cuisine wins UNESCO status.
+- **Middle East (6).** Eisenkot's path narrows; the UAE quits the Sudan peace group; Houthi drones near Riyadh downed; Trump authorizes Syria aid; France holds an ex-Assad adviser; rain floods 20,000 Gaza shelters.
+- **Americas (8).** The El Niño storm floods California; the Senate passes the Epstein Files Bill II; the Supreme Court splits on rifle bans; Nvidia chips reached China, its CEO admits; Paraguay's ex-first lady is charged; Canada probes an AI cyberattack; Warren Buffett dies at 96; Haiti opens a new hospital.
+- **Economy & markets (5).** Asia stocks edge higher; the Dow rises for a seventh day; Brent nears $96 on Hormuz clashes; gold nears $3,640 an ounce; Tata puts Rs 11,500 crore into Air India.
+- **Science & climate (2).** Severe El Niños are now six times more often; 'slopaganda' is Oxford's Word of the Year.
+- **Sport (2).** Marsh's 105 sinks England (Australia win by 33 runs, England take the series 3–2); the India–New Zealand Test ends in a draw.
+- **Africa (4).** A boat capsizes off Mauritania; Nigeria village raids kill 40+; a Cape Town body-fraud probe; Uganda star Jose Chameleone dies at 47.
 
 ## How the entry works
 
